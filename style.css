@@ -1,0 +1,46 @@
+/* Chacha Web */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #29233a; background: #fffaf7; line-height: 1.6; }
+.navbar { display: flex; justify-content: space-between; padding: 18px 8%; background: white; }
+.logo { color: #29233a; font-size: 22px; font-weight: bold; text-decoration: none; }
+.nav-link { color: #62566f; text-decoration: none; }
+
+/* Hero banner */
+.hero { min-height: 420px; padding: 65px 8%; display: flex; align-items: center; justify-content: space-between; gap: 30px;
+  background: linear-gradient(90deg, #fffaf7f5, #fffaf7bb), url("https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?auto=format&fit=crop&w=1600&q=80") center/cover; }
+.hero-content { max-width: 600px; }
+.small-title { color: #b65c69; font-size: 12px; font-weight: bold; letter-spacing: 2px; }
+h1 { margin: 8px 0; font-size: clamp(38px, 6vw, 64px); line-height: 1.1; }
+h1 span { color: #c86e7c; }
+.hero-text { max-width: 460px; color: #655b69; margin-bottom: 25px; }
+.button { display: inline-block; padding: 12px 22px; border-radius: 25px; background: #c86e7c; color: white; font-weight: bold; text-decoration: none; }
+.button:hover { background: #a95362; }
+
+/* Creator avatar */
+.creator { text-align: center; color: #62566f; font-size: 14px; }
+.avatar { width: 140px; height: 140px; object-fit: cover; border-radius: 50%; border: 6px solid white; }
+
+/* Cat cards */
+.cats-section { padding: 60px 8%; }
+.section-heading { text-align: center; margin-bottom: 30px; }
+.section-heading h2 { margin: 5px 0; font-size: 32px; }
+.section-heading p { color: #766b78; }
+.cards-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.cat-card { overflow: hidden; border-radius: 16px; background: white; box-shadow: 0 5px 20px #3c23250f; }
+.cat-card img { width: 100%; height: 170px; object-fit: cover; display: block; }
+.card-content { display: block; padding: 15px; }
+.card-content strong, .card-content span { display: block; }
+.card-content span { color: #766b78; font-size: 14px; }
+footer { text-align: center; padding: 20px; color: #766b78; font-size: 13px; }
+
+/* Mobile layout */
+@media (max-width: 850px) {
+  .cards-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero { flex-direction: column; align-items: flex-start; }
+  .creator { display: flex; align-items: center; gap: 15px; }
+  .avatar { width: 95px; height: 95px; }
+}
+@media (max-width: 550px) {
+  .cards-grid { grid-template-columns: 1fr; }
+  .hero, .cats-section { padding: 40px 5%; }
+}
